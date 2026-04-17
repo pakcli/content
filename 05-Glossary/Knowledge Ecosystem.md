@@ -1,0 +1,5 @@
+> The idea of a **Knowledge Ecosystem** is an approach to knowledge management which claims to foster the dynamic evolution of knowledge interactions between entities to improve decision-making and innovation through improved evolutionary networks of collaboration.
+>
+> In contrast to purely directive management efforts that attempt either to manage or direct outcomes, knowledge digital ecosystems espouse that knowledge strategies should focus more on enabling self-organization in response to changing environments. The suitability between knowledge and problems confronted defines the degree of "fitness" of a knowledge ecosystem. Articles discussing such ecological approaches typically incorporate elements of complex adaptive systems theory. Known implementation considerations of knowledge ecosystem include the Canadian Government.
+>
+> [Wikipedia](https://en.wikipedia.org/wiki/Knowledge%20ecosystem)

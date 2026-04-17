@@ -1,0 +1,5 @@
+> A **Magister** degree (also magistar, female form: magistra; from Latin: magister, "teacher") is an academic degree used in various systems of higher education.
+>
+> The magister degree arose in medieval universities in Europe and was originally equal to the doctorate; while the doctorate was originally conferred in theology, law and medicine, the magister degree was usually conferred in the liberal arts, broadly known as "philosophy" in continental Europe, which encompassed all other academic subjects. In some countries, the title has retained this original meaning until the modern age, while in other countries, magister has become the title of a lower degree, in some cases parallel with a master's degree (whose name is cognate).
+>
+> [Wikipedia](https://en.wikipedia.org/wiki/Magister%20degree)

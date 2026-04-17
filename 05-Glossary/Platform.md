@@ -1,0 +1,7 @@
+> Dalam ilmu komputer, **Platform** merupakan kombinasi antara sebuah arsitektur peranti keras dengan sebuah kerangka kerja peranti lunak (termasuk kerangka kerja aplikasi). Kombinasi tersebut memungkinkan sebuah peranti lunak, khusus peranti lunak aplikasi, dapat berjalan. Platform yang umum sudah menyertakan arsitektur, sistem operasi, bahasa pemrograman dan antarmuka yang terkait (pustaka sistem runtime atau antarmuka pengguna grafis) untuk komputer.
+>
+> Platform adalah unsur penting dalam pengembangan peranti lunak. Platform mungkin dapat didefinisikan secara sederhana sebagai tempat menjalankan peranti lunak. Penyelenggara platform menyediakan pengembang peranti lunak dengan kesepakatan serangkaian kode logika yang akan berjalan secara konsisten sepanjang platform berjalan di atas platform yang lainnya. Kode logika ini mencakup kode bita, kode sumber, dan kode mesin. Dengan demikian, pelaksanaan program tidak dibatasi oleh jenis sistem operasi yang tersedia. Platform teah menggantikan sebagian besar bahasa mesin mandiri.
+>
+> Beberapa platform peranti lunak mengemulasi platform peranti keras secara menyeluruh, seperti pada pemayaan sistem.
+>
+> [Wikipedia](https://id.wikipedia.org/wiki/Platform%20komputasi)

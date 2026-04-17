@@ -1,0 +1,3 @@
+ > **Google Colab**oratory, or Google Colab for short, is a free, cloud-based Jupyter Notebook environment provided by Google. It allows users to write and execute Python code through the browser, especially suited for machine learning, data analysis, and education.  Google Colab provides an online integrated development environment (IDE) for Python that requires no setup and runs entirely in the cloud. It offers free access to computing resources, including GPUs and TPUs, making it popular among researchers and students working on deep learning and data science projects.
+>
+> [Wikipedia](https://en.wikipedia.org/wiki/Google%20Colab)
